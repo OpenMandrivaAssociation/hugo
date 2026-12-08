@@ -1,17 +1,17 @@
 %define debug_package %{nil}
 
 Name:		hugo
-Version:	0.171.2
+Version:	0.172.0
 Release:	1
 Source0:	https://github.com/gohugoio/hugo/archive/v%{version}/%{name}-%{version}.tar.gz
 # Vendor contains the dependencies needed to build hugo.
 # Use the create_vendor script to create this file.
-Source1:	vendor20261208.tar.gz
+Source1:	vendor-0.172.0.tar.gz
 Summary:	A static site generator written in Go.
 URL:		https://gohugo.io/
 License:	Apache 2.0
 Group:		development
-BuildRequires:	golang >= 1.27
+BuildRequires:	golang >= 1.27.5
 BuildRequires:	zstd
 
 %description
