@@ -6,8 +6,8 @@
 set -euo pipefail
 
 NAME=hugo
-VERSION=0.172.0
-VENDOR=vendor-0.172.0.tar.gz
+VERSION=0.172.3
+VENDOR=vendor-0.172.3.tar.gz
 Source0="https://github.com/gohugoio/hugo/archive/v${VERSION}/${NAME}-${VERSION}.tar.gz"
 
 cd "$(dirname "$0")"
